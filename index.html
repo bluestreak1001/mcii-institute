@@ -3,10 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Maritime Credential Integrity Group LLC</title>
+<title>Maritime Credential Integrity Institute (MCII)</title>
+<meta name="description" content="Identifying and documenting structural gaps in federal maritime credentialing and drug-testing oversight—through verified research, statutory review, and constructive policy engagement.">
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
 <style>
 *{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
 :root{
   --navy:#1B2F5E;
   --navy-dark:#0F1E3D;
@@ -23,7 +25,7 @@ body{font-family:'Source Sans 3',sans-serif;background:var(--cream);color:var(--
 nav{background:var(--navy-dark);padding:0 2rem;display:flex;align-items:center;justify-content:space-between;height:60px;border-bottom:2px solid var(--gold);}
 .nav-brand{font-family:'Playfair Display',serif;color:var(--gold);font-size:1.3rem;letter-spacing:0.08em;}
 .nav-links{display:flex;gap:2rem;list-style:none;}
-.nav-links a{color:#B8C4D8;text-decoration:none;font-size:0.85rem;letter-spacing:0.06em;text-transform:uppercase;cursor:default;}
+.nav-links a{color:#B8C4D8;text-decoration:none;font-size:0.85rem;letter-spacing:0.06em;text-transform:uppercase;cursor:pointer;}
 .nav-links a:hover{color:var(--gold-light);}
 
 .hero{background:var(--navy);position:relative;overflow:hidden;padding:4rem 2rem 3rem;text-align:center;border-bottom:3px solid var(--gold);}
@@ -57,13 +59,14 @@ nav{background:var(--navy-dark);padding:0 2rem;display:flex;align-items:center;j
 .pillar{border:1px solid rgba(184,151,58,0.3);padding:1.5rem;background:rgba(255,255,255,0.03);}
 .pillar-icon{font-size:1.6rem;margin-bottom:0.8rem;}
 .pillar-title{font-family:'Playfair Display',serif;color:var(--gold-light);font-size:1.05rem;margin-bottom:0.5rem;}
-.pillar-text{font-size:0.88rem;color:#9BAFC8;line-height:1.7;font-style:italic;}
+.pillar-text{font-size:0.88rem;color:#9BAFC8;line-height:1.7;}
 
 .about-strip{background:var(--cream);padding:3.5rem 2rem;border-top:1px solid #D4C9A8;position:relative;overflow:hidden;}
 .about-strip::after{content:'〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜〜';position:absolute;bottom:0;left:0;right:0;font-size:2rem;color:var(--navy);opacity:0.04;letter-spacing:0.5rem;pointer-events:none;overflow:hidden;white-space:nowrap;}
 .about-inner{max-width:860px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:3rem;align-items:center;position:relative;z-index:1;}
 .about-stat{text-align:center;border:1px solid #D4C9A8;padding:1.5rem;}
 .stat-number{font-family:'Playfair Display',serif;font-size:2.8rem;color:var(--navy);font-weight:700;}
+.stat-number.stat-phrase{font-size:1.35rem;line-height:1.25;}
 .stat-label{font-size:0.8rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--text-muted);margin-top:0.3rem;}
 
 .contact{background:var(--navy);padding:3.5rem 2rem;text-align:center;border-top:3px solid var(--gold);position:relative;overflow:hidden;}
@@ -90,8 +93,8 @@ footer{background:var(--navy-dark);border-top:1px solid rgba(184,151,58,0.2);pad
 <nav>
   <span class="nav-brand">MCII</span>
   <ul class="nav-links">
-    <li><a>Mission</a></li>
-    <li><a>Focus Areas</a></li>
+    <li><a href="#mission">Mission</a></li>
+    <li><a href="#focus">Focus Areas</a></li>
     <li><a href="#contact">Contact</a></li>
   </ul>
 </nav>
@@ -101,13 +104,13 @@ footer{background:var(--navy-dark);border-top:1px solid rgba(184,151,58,0.2);pad
   <div class="hero-anchor">⚓</div>
   <div class="hero-monogram">MC<span>II</span></div>
   <div class="hero-rule"></div>
-  <div class="hero-org">Maritime Credential Integrity Group LLC</div>
+  <div class="hero-org">Maritime Credential Integrity Institute (MCII)</div>
   <div class="hero-sub">Restoring Accountability to Maritime Credential Verification</div>
-  <p class="hero-tagline">Identifying and addressing systemic gaps in federal maritime credentialing and drug testing oversight — through documentation, research, and policy engagement.</p>
+  <p class="hero-tagline">Identifying and documenting structural gaps in federal maritime credentialing and drug-testing oversight—through verified research, statutory review, and constructive policy engagement.</p>
   <div class="hero-badges">
-    <span class="badge">New York LLC · Est. 2026</span>
+    <span class="badge">A policy research initiative of Maritime Credential Integrity Group LLC</span>
     <span class="badge">Suffolk County, NY</span>
-    <span class="badge">Federal Regulatory Research</span>
+    <span class="badge">Est. 2026</span>
   </div>
 </section>
 
@@ -118,7 +121,7 @@ footer{background:var(--navy-dark);border-top:1px solid rgba(184,151,58,0.2);pad
   <div class="section-inner">
     <div class="section-eyebrow">Our Mission</div>
     <h2 class="section-title">Accountability Where It Has Been Absent</h2>
-    <p class="section-body">The commercial maritime industry operates under a federal credentialing framework administered by the United States Coast Guard National Maritime Center. While that framework establishes rigorous standards for mariner licensing and credential oversight, independent research has identified areas where systemic gaps may exist. Maritime Credential Integrity Group LLC was founded to examine those gaps, document findings through verified evidence, and offer constructive assistance toward strengthening the integrity of the nation's maritime credentialing system.</p>
+    <p class="section-body">The U.S. commercial maritime industry operates under a federal credentialing and chemical-testing framework administered by the United States Coast Guard under 46 CFR Part 16 and 49 CFR Part 40. While that framework sets rigorous standards for mariner qualifications, decades-old reporting silos leave marine employers and regulators without a reliable way to verify cross-employer testing compliance—particularly across small and uninspected vessel operations. MCII examines these gaps using primary federal records and offers constructive, practical recommendations to strengthen maritime safety without imposing unnecessary burdens on compliant mariners.</p>
   </div>
 </section>
 
@@ -129,23 +132,23 @@ footer{background:var(--navy-dark);border-top:1px solid rgba(184,151,58,0.2);pad
     <div class="pillars-grid">
       <div class="pillar">
         <div class="pillar-icon">⚓</div>
-        <div class="pillar-title">Credential Integrity</div>
-        <p class="pillar-text">Details Forthcoming.</p>
+        <div class="pillar-title">Credential &amp; Testing Oversight</div>
+        <p class="pillar-text">Under 46 CFR §16.201(c) and 49 CFR §40.25, positive drug tests are reported to the Coast Guard—not shared across marine employers—while background checks rely on voluntary prior-employer disclosure. Unlike commercial trucking's FMCSA Clearinghouse, maritime has no centralized mechanism to prevent a failed test from going unseen between employers.</p>
       </div>
       <div class="pillar">
         <div class="pillar-icon">🧭</div>
         <div class="pillar-title">Regulatory Gap Analysis</div>
-        <p class="pillar-text">Details Forthcoming.</p>
+        <p class="pillar-text">We track federal rulemakings and statutory mandates affecting maritime testing, including the Coast Guard's dormant 2012 chemical-testing rulemaking (RIN 1625-AB58), voluntary uninspected passenger vessel oversight, and the 10-employee MIS reporting exemption under 46 CFR §16.500.</p>
       </div>
       <div class="pillar">
         <div class="pillar-icon">📋</div>
-        <div class="pillar-title">Documentation & Research</div>
-        <p class="pillar-text">Details Forthcoming.</p>
+        <div class="pillar-title">Documentation &amp; Research</div>
+        <p class="pillar-text">Our work builds on primary federal data and third-party findings—including Congress's 2022 mandate for an electronic mariner credential and testing-results database (§11511, Pub. L. 117-263) and the 2026 National Academies recommendation (Rec. 3-1) calling for unified industry-wide drug and alcohol testing data collection.</p>
       </div>
       <div class="pillar">
         <div class="pillar-icon">🏛️</div>
         <div class="pillar-title">Policy Engagement</div>
-        <p class="pillar-text">Details Forthcoming.</p>
+        <p class="pillar-text">We engage constructively with congressional oversight committees, federal agencies, and maritime trade associations to support practical, privacy-respecting reforms—starting with mandatory MRO reporting of verified violations and transparent implementation of existing federal mandates.</p>
       </div>
     </div>
   </div>
@@ -155,17 +158,17 @@ footer{background:var(--navy-dark);border-top:1px solid rgba(184,151,58,0.2);pad
   <div class="about-inner">
     <div>
       <div class="section-eyebrow">About the Organization</div>
-      <h2 class="section-title" style="font-size:1.5rem;">Founded by a Credentialed Mariner and Former Law Enforcement Professional</h2>
-      <p class="section-body" style="font-size:0.93rem;">MCII was established by a retired NYPD Lieutenant with over 21 years of service and an active USCG Merchant Mariner Credential. The organization's work draws on direct experience with both the maritime credentialing system and large-scale cross-database statistical analysis developed during law enforcement service.</p>
+      <h2 class="section-title" style="font-size:1.5rem;">Founded by a Credentialed Mariner and Former NYPD Lieutenant</h2>
+      <p class="section-body" style="font-size:0.93rem;">MCII was founded by Charles L., an active USCG-credentialed mariner and retired NYPD Lieutenant whose work focused on crime statistics and building in-house relational databases to cross-reference records across siloed bureaus (Patrol, Housing, and Transit)—directly informing MCII's focus on closing fragmented reporting gaps in maritime drug testing.</p>
     </div>
     <div style="display:flex;flex-direction:column;gap:1rem;">
       <div class="about-stat">
-        <div class="stat-number">21+</div>
-        <div class="stat-label">Years Law Enforcement</div>
+        <div class="stat-number stat-phrase">Cross-Silo Database Design</div>
+        <div class="stat-label">Retired NYPD Lieutenant · Crime Statistics &amp; Databases</div>
       </div>
       <div class="about-stat">
         <div class="stat-number">MMC</div>
-        <div class="stat-label">Active USCG Credential</div>
+        <div class="stat-label">Active USCG Merchant Mariner Credential</div>
       </div>
     </div>
   </div>
@@ -173,13 +176,13 @@ footer{background:var(--navy-dark);border-top:1px solid rgba(184,151,58,0.2);pad
 
 <section class="contact" id="contact">
   <div class="contact-title">Contact MCII</div>
-  <p class="contact-sub">For inquiries, please reach out directly.</p>
+  <p class="contact-sub">For policy, research, or media inquiries, reach out directly at <a href="mailto:info@mcii.institute" style="color:#D4AF5A;text-decoration:none;">info@mcii.institute</a>.</p>
   <a href="mailto:info@mcii.institute" class="contact-email">info@mcii.institute</a>
 </section>
 
 <footer>
-  <span class="footer-brand">Maritime Credential Integrity Group LLC</span>
-  <span class="footer-legal">© 2026 MCII · Suffolk County, New York · DOS ID: DOS1336-2026-030778</span>
+  <span class="footer-brand">Maritime Credential Integrity Institute (MCII)</span>
+  <span class="footer-legal">Maritime Credential Integrity Institute (MCII) is a policy research initiative of Maritime Credential Integrity Group LLC (Suffolk County, NY). © 2026 · DOS ID: DOS1336-2026-030778</span>
 </footer>
 
 </body>
